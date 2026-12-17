@@ -6,7 +6,7 @@ I build software applications, solve algorithmic problems, and explore how data 
 
 - 🎓 Pursuing B.Tech in Computer Science & Engineering at **NIT Jalandhar**
 - 💻 Building projects that combine software development with analytical problem-solving
-- 🧠 **600+ problems solved on LeetCode** | Contest Rating: **1850+**
+- 🧠 **600+ problems solved on LeetCode** | Contest Rating: **1800+**
 - 🌱 Currently deepening my understanding of DSA, core CS fundamentals, and system design
 
 <p align="center">
