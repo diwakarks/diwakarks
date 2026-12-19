@@ -2,7 +2,7 @@
 
 ### Computer Science Undergraduate at NIT Jalandhar | Aspiring Software Engineer
 
-I build software applications, solve algorithmic problems, and explore how data and technology can address practical challenges. My interests lie in **software engineering, backend development, and data-driven systems.**
+I build software applications, solve algorithmic problems, and explore how data and technology can address practical challenges. My particularl interests lie in **software engineering, backend development, and data-driven systems.**
 
 - 🎓 Pursuing B.Tech in Computer Science & Engineering at **NIT Jalandhar**
 - 💻 Building projects that combine software development with analytical problem-solving
