@@ -68,7 +68,6 @@ A collection of machine learning projects exploring data preprocessing, feature 
 **Data & Visualization:** Matplotlib, Plotly, Power BI, Excel
 
 ---
-
 ## Problem Solving
 
 <p align="center">
