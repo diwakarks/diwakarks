@@ -8,7 +8,6 @@ I build software applications, solve algorithmic problems, and explore how data 
 - 💻 Building projects that combine software development with analytical problem-solving
 - 🧠 **600+ problems solved on LeetCode** | Contest Rating: **1800+**
 - 🌱 Currently deepening my understanding of DSA, core CS fundamentals, and system design
-
 <p align="center">
   <a href="https://www.linkedin.com/in/diwakarks18">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
